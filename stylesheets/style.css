@@ -1,0 +1,194 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.learn{
+    top:0;
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center; 
+    background: linear-gradient(to left,red,yellow) ; 
+    color:white; 
+    padding:10px 10px; 
+    position: fixed;
+    z-index:999;
+    box-shadow: 100px 10px 15px rgba(0, 0, 100, 0.4);
+    width: 100%;
+}
+
+.menu{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.start{
+    background:#ff9800;
+    padding:5px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:15px;
+}
+
+.start a{
+color:white;
+text-decoration:none;
+}
+
+.logo{
+    height:50px;
+    width:50px;
+    border-radius:50%;
+}
+
+a{ 
+    color:white;
+    text-decoration: none;
+}
+
+.learning{
+    font-size: 20px;
+    flex:1;
+    text-align:center;
+}
+/*end navbar */
+/* start welcome-bar */
+.section{
+    background:pink;
+    margin-top:70px;
+    height:100px;
+}
+
+.stella{
+    text-align: center;
+    color:blue;
+}
+
+.kids{
+    text-align: center;
+    color:#119; 
+}
+/* end welcome-bar */
+/* start about */
+.mission{
+    display: flex;
+}
+
+.vision{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.program{
+    margin-left:350px;
+}
+
+.reading{
+    margin-right:250px;
+    color:orange;
+    text-decoration: underline;
+}
+
+.solving{
+    color:red;
+    text-decoration: underline;
+}
+
+.solve{
+    display: flex;
+}
+
+.follow{
+    color:blue;
+}
+/* end about */
+/* from footer */
+footer{
+    background: linear-gradient(#1b1b4d, #090923);
+    color:white;
+    padding:40px 20px;
+    margin-top:50px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-around;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.footer-box{
+    width:250px;
+}
+
+.footer-box h2{
+    color:#ffd700;
+    font-size:25px;
+}
+
+.footer-box h3{
+    color:#00ffcc;
+}
+
+.footer-box a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    margin:10px 0;
+}
+
+.footer-box a:hover{
+    transform:translateX(5px);
+    color:#ffd700;
+}
+
+.footer-box p{
+    line-height:1.6;
+}
+
+.copyright{
+    text-align:center;
+    margin-top:40px;
+    border-top:1px solid white;
+    padding-top:20px;
+}
+
+.advent{
+    font-size:10px;
+    position:relative;
+    top:-30px;
+}
+
+footer::before{
+content:"✨ 🌟 ⭐ 🌙";
+display:block;
+text-align:center;
+font-size:25px;
+margin-bottom:20px;
+}
+/* end footer*/
+/* media */
+@media(max-width:768px){
+
+.learn{
+    flex-direction:column;
+}
+
+.learning{
+    padding:10px;
+}
+
+.footer-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.mission{
+    flex-direction:column;
+}
+
+}
